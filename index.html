@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<title>Undangan Pernikahan Windu &amp; Putri</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html,body{margin:0;padding:0;background:#050505;color:#f5efe2;font-family:'Playfair Display',Georgia,'Times New Roman',serif;font-size:13.5px;line-height:1.55;overflow-x:hidden;}
+body{display:flex;justify-content:center;}
+a{color:#d7ab54;text-decoration:none;}
+button,input,select,textarea{font-family:inherit;font-size:13.5px;}
+button{cursor:pointer;}
+.standalone-wrap{width:100%;max-width:460px;min-height:100vh;background:#050505;box-shadow:0 0 40px rgba(0,0,0,.6);position:relative;overflow-x:hidden;}
+.inv-script{font-family:'Great Vibes','Brush Script MT','Segoe Script',Georgia,serif;font-style:italic;}
+.inv-gold-text{
+  background:linear-gradient(180deg,#f7e29c 0%,#d7ab54 50%,#a87826 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  color:#d7ab54;
+}
+.inv-cover{
+  position:relative;min-height:100vh;display:flex;flex-direction:column;
+  align-items:center;justify-content:space-between;text-align:center;
+  padding:38px 20px 30px;overflow:hidden;
+  background:radial-gradient(circle at 75% 22%, #4a0b12 0%, #160a0b 48%, #050505 100%);
+}
+.inv-bg-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.45) 55%,rgba(5,5,5,.92) 100%);z-index:1;}
+.inv-content-z{position:relative;z-index:2;width:100%;}
+.inv-guest-box{
+  width:100%;max-width:300px;margin:10px auto;padding:14px 16px;
+  background:rgba(255,255,255,.88);color:#161616;border-radius:10px;
+  font-weight:700;font-size:18px;box-shadow:0 6px 20px rgba(0,0,0,.35);
+  min-height:64px;display:flex;align-items:center;justify-content:center;
+}
+.inv-btn-open{
+  margin-top:14px;padding:11px 26px;border-radius:99px;border:1px solid #d7ab54;
+  background:linear-gradient(135deg,#c89d47,#8d641d);color:#fff;font-weight:700;
+  font-size:13.5px;letter-spacing:.5px;box-shadow:0 6px 18px rgba(0,0,0,.4);
+}
+.inv-section{padding:34px 18px;text-align:center;position:relative;}
+.inv-divider{display:flex;align-items:center;justify-content:center;margin:14px auto;max-width:240px;opacity:.9;}
+.inv-std-grid{
+  display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:8px;align-items:center;
+  max-width:380px;margin:18px auto 12px;text-align:center;
+}
+.inv-countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:320px;margin:16px auto;}
+.inv-cd-box{padding:8px 4px;border-radius:8px;border:1px solid rgba(215,171,84,.4);background:rgba(255,255,255,.05);}
+.inv-card{
+  border-radius:12px;padding:14px;margin:10px auto;max-width:360px;text-align:left;
+  border:1px solid rgba(215,171,84,.35);background:rgba(255,255,255,.05);
+}
+.inv-qris-card{
+  background:#ffffff;color:#111;border-radius:12px;padding:12px;margin:12px auto;
+  max-width:320px;text-align:center;border:2px solid #d7ab54;
+}
+.field{margin-bottom:10px;}
+.input,.select,.textarea{
+  width:100%;padding:9px 11px;border:1px solid rgba(215,171,84,.45);border-radius:9px;
+  background:rgba(255,255,255,.95);color:#1a1a1a;outline:none;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:8px 14px;border-radius:9px;border:1px solid #d7ab54;
+  font-weight:700;font-size:12.5px;
+}
+.btn-gold{background:#c8a45d;color:#1a1406;}
+.btn-primary{background:#0f3d2e;color:#fff;border-color:#0f3d2e;}
+.toast{
+  position:fixed;bottom:18px;left:50%;transform:translateX(-50%) translateY(20px);
+  background:#0f2b21;color:#fff;padding:10px 16px;border-radius:99px;font-size:13px;font-weight:600;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);z-index:500;opacity:0;pointer-events:none;transition:all .22s;
+  max-width:92vw;text-align:center;border:1px solid rgba(200,164,93,.6);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+.inv-lightbox{
+  position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:400;display:none;
+  align-items:center;justify-content:center;padding:16px;
+}
+.inv-lightbox.show{display:flex;}
+</style>
+</head>
+<body>
+<div class="standalone-wrap">
+
+  <!-- 1. SAMPUL -->
+  <section id="inv_cover" class="inv-cover">
+    <div class="inv-bg-overlay"></div>
+    <div class="inv-content-z" style="margin-top:6px;">
+      <div style="margin-bottom:10px;">
+        <svg width="74" height="96" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M50 4 C64 26 86 58 92 94 C94 106 84 116 70 118 L70 124 L30 124 L30 118 C16 116 6 106 8 94 C14 58 36 26 50 4 Z" stroke="#ffffff" stroke-width="2.6" fill="rgba(255,255,255,0.06)"/>
+          <path d="M50 14 C60 34 78 60 83 92 C84 101 77 108 66 110 L34 110 C23 108 16 101 17 92 C22 60 40 34 50 14 Z" stroke="#ffffff" stroke-width="1.6"/>
+          <path d="M50 26 L50 106" stroke="#ffffff" stroke-width="2"/>
+          <path d="M50 40 C38 38 30 48 34 56 C38 62 46 58 50 52 C54 58 62 62 66 56 C70 48 62 38 50 40 Z" stroke="#ffffff" stroke-width="1.6"/>
+          <path d="M50 58 C34 56 22 68 27 78 C32 86 44 80 50 72 C56 80 68 86 73 78 C78 68 66 56 50 58 Z" stroke="#ffffff" stroke-width="1.6"/>
+          <rect x="38" y="88" width="24" height="20" stroke="#ffffff" stroke-width="1.8"/>
+          <path d="M35 88 L50 78 L65 88 Z" stroke="#ffffff" stroke-width="1.6"/>
+          <circle cx="50" cy="30" r="3" fill="#d7ab54"/>
+        </svg>
+      </div>
+      <div style="font-size:21px;letter-spacing:2.5px;font-weight:700;color:#ffffff;text-shadow:0 2px 10px rgba(0,0,0,.6);">UNDANGAN<br>PERNIKAHAN</div>
+    </div>
+
+    <div class="inv-content-z" style="margin-top:auto;padding-top:34px;">
+      <div class="inv-script inv-gold-text" style="font-size:48px;line-height:1.15;font-weight:700;filter:drop-shadow(0 3px 10px rgba(0,0,0,.7));">Windu &amp; Putri</div>
+      <div style="margin-top:12px;font-size:13.5px;color:#f4efe4;">Kepada Yth.<br>Bapak/Ibu/Saudara/i</div>
+      <div class="inv-guest-box"><span id="invGuestNameDisplay">Bapak/Ibu/Saudara/i</span></div>
+      <div style="font-size:12px;color:#e6dfd1;max-width:290px;margin:6px auto;">Mohon maaf apabila ada kesalahan dalam penulisan nama</div>
+      <div class="inv-divider">
+        <svg width="220" height="22" viewBox="0 0 220 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="6" y1="11" x2="72" y2="11" stroke="#d7ab54" stroke-width="1.2" opacity="0.85"/>
+          <line x1="148" y1="11" x2="214" y2="11" stroke="#d7ab54" stroke-width="1.2" opacity="0.85"/>
+          <path d="M76 11 C84 3 94 3 100 11 C94 19 84 19 76 11 Z" stroke="#d7ab54" stroke-width="1.3"/>
+          <path d="M144 11 C136 3 126 3 120 11 C126 19 136 19 144 11 Z" stroke="#d7ab54" stroke-width="1.3"/>
+          <circle cx="110" cy="11" r="4" stroke="#d7ab54" stroke-width="1.4"/>
+          <circle cx="110" cy="11" r="1.6" fill="#d7ab54"/>
+        </svg>
+      </div>
+      <button class="inv-btn-open" onclick="document.getElementById('inv_isi').scrollIntoView({behavior:'smooth'})">&#9993; Buka Undangan</button>
+    </div>
+  </section>
+
+  <!-- 2. MEMPELAI & SAVE THE DATE -->
+  <section id="inv_isi" class="inv-section" style="background:linear-gradient(180deg,#1a0b0d 0%,#050505 24%);">
+    <div style="font-style:italic;font-size:13.5px;max-width:340px;margin:0 auto 10px;">"Tresna dumadi saking kersaning Gusti. Jumbuh ing raga, manunggal ing ati."</div>
+    <div style="font-style:italic;font-weight:700;font-size:14.5px;margin-bottom:12px;color:#d7ab54;">Assalamu'alaikum Warahmatullahi Wabarakatuh</div>
+    <div style="font-size:13px;max-width:340px;margin:0 auto 24px;opacity:.92;">Dengan memohon rahmat dan rida Allah Swt., kami bermaksud menyelenggarakan acara resepsi pernikahan kami:</div>
+
+    <div class="inv-script inv-gold-text" style="font-size:32px;font-weight:700;line-height:1.2;">Windu Purbo Pangestu</div>
+    <div style="font-size:13px;margin-top:4px;">Putra dari Bapak Kusworo dan Ibu Nurhayati</div>
+    <div style="font-size:12px;opacity:.82;">(Tanjung Harapan, Seputih Banyak, Lampung Tengah)</div>
+
+    <div class="inv-script" style="font-size:30px;color:#d7ab54;margin:12px 0;">&amp;</div>
+
+    <div class="inv-script inv-gold-text" style="font-size:32px;font-weight:700;line-height:1.2;">Putri Setiya Nurhawa Anggraini</div>
+    <div style="font-size:13px;margin-top:4px;">Putri dari Bapak Sarban dan Ibu Paerah</div>
+    <div style="font-size:12px;opacity:.82;">(Tambak Jaya, Way Tenong, Sekincau, Lampung Barat)</div>
+
+    <div class="inv-script" style="font-size:30px;margin-top:28px;color:#f5efe2;">Save The Date</div>
+    <div class="inv-std-grid">
+      <div style="border-right:1px solid rgba(215,171,84,.35);padding-right:6px;">
+        <div style="font-size:12px;letter-spacing:1.2px;font-weight:700;">MINGGU</div>
+        <div style="font-size:34px;font-weight:800;line-height:1;">27</div>
+        <div class="inv-script" style="font-size:28px;font-weight:800;color:#d7ab54;line-height:1.1;">DES</div>
+        <div style="font-size:14px;font-weight:700;">2026</div>
+      </div>
+      <div style="text-align:left;padding:0 4px;font-size:12.5px;">
+        <div style="font-weight:700;color:#d7ab54;">Resepsi Pernikahan</div>
+        <div style="margin:3px 0 8px;">Pukul 09.30 WIB - Selesai</div>
+        <div style="opacity:.92;">Tanjung Harapan, Seputih Banyak, Lampung Tengah</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:11px;font-weight:700;margin-bottom:5px;">QR Code Lokasi</div>
+        <img id="qrLokasiImg" src="" alt="QR Lokasi" style="width:82px;height:82px;background:#fff;padding:3px;border-radius:6px;display:block;margin:0 auto;">
+        <a href="https://maps.google.com/?q=Tanjung+Harapan,+Seputih+Banyak,+Lampung+Tengah" target="_blank" style="display:inline-block;margin-top:5px;font-size:10.5px;color:#d7ab54;text-decoration:underline;">Buka Peta</a>
+      </div>
+    </div>
+
+    <div class="inv-countdown" data-target-date="2026-12-27">
+      <div class="inv-cd-box"><div class="cd-d" style="font-size:18px;font-weight:800;color:#d7ab54;">0</div><div style="font-size:10px;">Hari</div></div>
+      <div class="inv-cd-box"><div class="cd-h" style="font-size:18px;font-weight:800;color:#d7ab54;">0</div><div style="font-size:10px;">Jam</div></div>
+      <div class="inv-cd-box"><div class="cd-m" style="font-size:18px;font-weight:800;color:#d7ab54;">0</div><div style="font-size:10px;">Menit</div></div>
+      <div class="inv-cd-box"><div class="cd-s" style="font-size:18px;font-weight:800;color:#d7ab54;">0</div><div style="font-size:10px;">Detik</div></div>
+    </div>
+
+    <div style="font-size:13px;max-width:340px;margin:20px auto 12px;opacity:.93;">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kedua mempelai.</div>
+    <div style="font-style:italic;font-size:13px;color:#d7ab54;">Rahayu slamet kang tinemu, berkahing Gusti lumuntur.</div>
+    <div style="font-style:italic;font-size:13px;margin-top:8px;">Wassalamu'alaikum Warahmatullahi Wabarakatuh<br>Terima kasih.</div>
+  </section>
+
+  <!-- 3. UCAPAN & RSVP -->
+  <section id="inv_ucapan" class="inv-section" style="border-top:1px solid rgba(215,171,84,.2);padding-bottom:46px;">
+    <div class="inv-script" style="font-size:30px;color:#d7ab54;margin-bottom:10px;">Ucapan &amp; RSVP</div>
+    <div class="inv-card">
+      <div class="field"><input id="rsvpName" class="input" placeholder="Nama Anda"></div>
+      <div class="field"><select id="rsvpStatus" class="select"><option value="Hadir">InsyaAllah Hadir</option><option value="Tidak Hadir">Berhalangan Hadir</option></select></div>
+      <div class="field"><textarea id="rsvpMsg" class="textarea" rows="2" placeholder="Tulis ucapan &amp; doa restu..."></textarea></div>
+      <button class="btn btn-gold" style="width:100%;" onclick="submitInvitationWish()">Kirim Ucapan</button>
+    </div>
+    <div id="invWishList">
+      <div class="inv-card">
+        <div style="display:flex;justify-content:space-between;"><strong style="color:#d7ab54;">Dana</strong><span style="font-size:10.5px;opacity:.8;">Hadir</span></div>
+        <div style="font-size:12.5px;margin-top:4px;">Selamat menempuh hidup baru Windu &amp; Putri! Semoga sakinah, mawaddah, warahmah.</div>
+      </div>
+      <div class="inv-card">
+        <div style="display:flex;justify-content:space-between;"><strong style="color:#d7ab54;">Yoga</strong><span style="font-size:10.5px;opacity:.8;">Hadir</span></div>
+        <div style="font-size:12.5px;margin-top:4px;">Barakallah, semoga lancar sampai hari H dan langgeng selalu.</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+(function(global){
+  var EXP = new Array(512), LOG = new Array(256);
+  (function(){ var x=1; for(var i=0;i<255;i++){ EXP[i]=x; LOG[x]=i; x<<=1; if(x&256) x^=285; } for(var i=255;i<512;i++) EXP[i]=EXP[i-255]; })();
+  function gfMul(a,b){ return (a===0||b===0)?0:EXP[LOG[a]+LOG[b]]; }
+  function polyMul(p,q){ var r=new Array(p.length+q.length-1).fill(0); for(var i=0;i<p.length;i++) for(var j=0;j<q.length;j++) r[i+j]^=gfMul(p[i],q[j]); return r; }
+  function rsGenPoly(deg){ var g=[1]; for(var i=0;i<deg;i++) g=polyMul(g,[1,EXP[i]]); return g; }
+  function rsEncode(data, ecLen){
+    var gen=rsGenPoly(ecLen), res=data.slice();
+    for(var i=0;i<ecLen;i++) res.push(0);
+    for(var i=0;i<data.length;i++){ var coef=res[i]; if(coef!==0) for(var j=0;j<gen.length;j++) res[i+j]^=gfMul(gen[j],coef); }
+    return res.slice(data.length);
+  }
+  var VER_M = [null,[26,10,1,16,0,0,[]],[44,16,1,28,0,0,[6,18]],[70,26,1,44,0,0,[6,22]],[100,18,2,32,0,0,[6,26]],[134,24,2,43,0,0,[6,30]],[172,16,4,27,0,0,[6,34]],[196,18,4,31,0,0,[6,22,38]],[242,22,2,38,2,39,[6,24,42]],[292,22,3,36,2,37,[6,26,46]],[346,26,4,43,1,44,[6,28,50]]];
+  var VER_INFO = {7:0x07C94,8:0x085BC,9:0x09A99,10:0x0A4D3};
+  var FMT_M = [0x5412,0x5125,0x5E7C,0x5B4B,0x45F9,0x40CE,0x4F97,0x4AA0];
+  function toUtf8Bytes(str){
+    var out=[];
+    for(var i=0;i<str.length;i++){
+      var c=str.charCodeAt(i);
+      if(c<128) out.push(c);
+      else if(c<2048) out.push(192|(c>>6),128|(c&63));
+      else out.push(224|(c>>12),128|((c>>6)&63),128|(c&63));
+    }
+    return out;
+  }
+  function makeQRMatrix(text){
+    var bytes=toUtf8Bytes(String(text||"https://maps.google.com")), ver=0;
+    for(var v=1;v<=10;v++){ var sp=VER_M[v], cap=sp[2]*sp[3]+sp[4]*sp[5], ov=(v<=9)?2:3; if(bytes.length+ov<=cap){ ver=v; break; } }
+    if(!ver){ ver=10; bytes=bytes.slice(0,210); }
+    var spec=VER_M[ver], totalData=spec[2]*spec[3]+spec[4]*spec[5], bits=[];
+    function pushBits(val,len){ for(var i=len-1;i>=0;i--) bits.push((val>>i)&1); }
+    pushBits(4,4); pushBits(bytes.length, ver<=9?8:16);
+    for(var i=0;i<bytes.length;i++) pushBits(bytes[i],8);
+    var maxBits=totalData*8;
+    for(var i=0;i<4 && bits.length<maxBits;i++) bits.push(0);
+    while(bits.length%8!==0) bits.push(0);
+    var dataCW=[];
+    for(var i=0;i<bits.length;i+=8){ var b=0; for(var j=0;j<8;j++) b=(b<<1)|bits[i+j]; dataCW.push(b); }
+    var pad=[0xEC,0x11], pi=0;
+    while(dataCW.length<totalData){ dataCW.push(pad[pi&1]); pi++; }
+    var dBlocks=[], eBlocks=[], offset=0;
+    for(var i=0;i<spec[2];i++){ var blk=dataCW.slice(offset,offset+spec[3]); offset+=spec[3]; dBlocks.push(blk); eBlocks.push(rsEncode(blk,spec[1])); }
+    for(var i=0;i<spec[4];i++){ var blk=dataCW.slice(offset,offset+spec[5]); offset+=spec[5]; dBlocks.push(blk); eBlocks.push(rsEncode(blk,spec[1])); }
+    var finalCW=[], maxD=Math.max(spec[3],spec[5]);
+    for(var i=0;i<maxD;i++) for(var b=0;b<dBlocks.length;b++) if(i<dBlocks[b].length) finalCW.push(dBlocks[b][i]);
+    for(var i=0;i<spec[1];i++) for(var b=0;b<eBlocks.length;b++) finalCW.push(eBlocks[b][i]);
+    var size=ver*4+17;
+    var mat=Array.from({length:size},function(){return new Array(size).fill(0);});
+    var res=Array.from({length:size},function(){return new Array(size).fill(false);});
+    function setMod(r,c,val,isRes){ if(r>=0&&r<size&&c>=0&&c<size){ mat[r][c]=val?1:0; if(isRes) res[r][c]=true; } }
+    function drawFinder(r,c){
+      for(var dr=-1;dr<=7;dr++) for(var dc=-1;dc<=7;dc++){
+        var rr=r+dr, cc=c+dc; if(rr<0||rr>=size||cc<0||cc>=size) continue;
+        var on=(dr>=0&&dr<=6&&dc>=0&&dc<=6)&&((dr===0||dr===6||dc===0||dc===6)||(dr>=2&&dr<=4&&dc>=2&&dc<=4));
+        setMod(rr,cc,on,true);
+      }
+    }
+    drawFinder(0,0); drawFinder(0,size-7); drawFinder(size-7,0);
+    var ac=spec[6];
+    for(var i=0;i<ac.length;i++) for(var j=0;j<ac.length;j++){
+      var ar=ac[i], acc=ac[j];
+      if((ar===6&&acc===6)||(ar===6&&acc===size-7)||(ar===size-7&&acc===6)) continue;
+      for(var dr=-2;dr<=2;dr++) for(var dc=-2;dc<=2;dc++) setMod(ar+dr,acc+dc,Math.abs(dr)===2||Math.abs(dc)===2||(dr===0&&dc===0),true);
+    }
+    for(var i=8;i<size-8;i++){ if(!res[6][i]) setMod(6,i,(i%2===0),true); if(!res[i][6]) setMod(i,6,(i%2===0),true); }
+    setMod(size-8,8,1,true);
+    for(var i=0;i<9;i++){ res[8][i]=true; res[i][8]=true; }
+    for(var i=size-8;i<size;i++){ res[8][i]=true; res[i][8]=true; }
+    if(ver>=7){
+      var vi=VER_INFO[ver];
+      for(var i=0;i<18;i++){ var bit=(vi>>i)&1, r=Math.floor(i/3), c=size-11+(i%3); setMod(r,c,bit,true); setMod(c,r,bit,true); }
+    }
+    var bitIdx=0, totalBits=finalCW.length*8, up=true;
+    for(var col=size-1;col>0;col-=2){
+      if(col===6) col--;
+      for(var rowStep=0;rowStep<size;rowStep++){
+        var row=up?(size-1-rowStep):rowStep;
+        for(var dx=0;dx<2;dx++){
+          var c=col-dx;
+          if(!res[row][c]){ var bit=0; if(bitIdx<totalBits){ bit=(finalCW[bitIdx>>3]>>(7-(bitIdx&7)))&1; bitIdx++; } mat[row][c]=bit; }
+        }
+      }
+      up=!up;
+    }
+    function applyMask(m){
+      var g=mat.map(function(r){return r.slice();});
+      for(var r=0;r<size;r++) for(var c=0;c<size;c++){
+        if(res[r][c]) continue;
+        var inv=false;
+        if(m===0) inv=(r+c)%2===0; else if(m===1) inv=r%2===0; else if(m===2) inv=c%3===0; else if(m===3) inv=(r+c)%3===0;
+        else if(m===4) inv=(Math.floor(r/2)+Math.floor(c/3))%2===0; else if(m===5) inv=((r*c)%2+(r*c)%3)===0;
+        else if(m===6) inv=(((r*c)%2+(r*c)%3)%2)===0; else inv=(((r+c)%2+(r+c)%3)%2)===0;
+        if(inv) g[r][c]^=1;
+      }
+      var fi=FMT_M[m];
+      for(var i=0;i<15;i++){
+        var bit=(fi>>i)&1;
+        if(i<6) g[i][8]=bit; else if(i<8) g[i+1][8]=bit; else g[size-15+i][8]=bit;
+        if(i<8) g[8][size-1-i]=bit; else if(i<9) g[8][15-i]=bit; else g[8][14-i]=bit;
+      }
+      return g;
+    }
+    return applyMask(0);
+  }
+  global.generateQRDataURL = function(text, px){
+    px = px || 180;
+    try{
+      var m=makeQRMatrix(text), n=m.length, q=4, tot=n+q*2, sc=Math.max(2,Math.floor(px/tot)), dim=tot*sc;
+      var c=document.createElement("canvas"); c.width=dim; c.height=dim;
+      var ctx=c.getContext("2d"); ctx.fillStyle="#ffffff"; ctx.fillRect(0,0,dim,dim); ctx.fillStyle="#000000";
+      for(var r=0;r<n;r++) for(var col=0;col<n;col++) if(m[r][col]) ctx.fillRect((col+q)*sc,(r+q)*sc,sc,sc);
+      return c.toDataURL("image/png");
+    }catch(e){ return ""; }
+  };
+})(window);
+
+(function(){
+  var params = new URLSearchParams(window.location.search);
+  var guest = params.get("untuk") || params.get("to") || "Bapak/Ibu/Saudara/i";
+  var el = document.getElementById("invGuestNameDisplay"); if(el) el.textContent = guest;
+  var rn = document.getElementById("rsvpName"); if(rn && guest !== "Bapak/Ibu/Saudara/i") rn.value = guest;
+
+  var qrEl = document.getElementById("qrLokasiImg");
+  if(qrEl) qrEl.src = generateQRDataURL("https://maps.google.com/?q=Tanjung+Harapan,+Seputih+Banyak,+Lampung+Tengah", 160);
+
+  var box = document.querySelector(".inv-countdown");
+  if(box){
+    var target = new Date("2026-12-27T09:30:00+07:00").getTime();
+    function tick(){
+      var diff = Math.max(0, target - Date.now());
+      box.querySelector(".cd-d").textContent = Math.floor(diff/86400000);
+      box.querySelector(".cd-h").textContent = Math.floor((diff%86400000)/3600000);
+      box.querySelector(".cd-m").textContent = Math.floor((diff%3600000)/60000);
+      box.querySelector(".cd-s").textContent = Math.floor((diff%60000)/1000);
+    }
+    tick(); setInterval(tick, 1000);
+  }
+})();
+
+function showToast(m){
+  var t=document.getElementById("toast"); t.textContent=m; t.classList.add("show");
+  setTimeout(function(){ t.classList.remove("show"); }, 2500);
+}
+function esc(s){ return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function submitInvitationWish(){
+  var n=document.getElementById("rsvpName").value.trim(), s=document.getElementById("rsvpStatus").value, m=document.getElementById("rsvpMsg").value.trim();
+  if(!n||!m){ showToast("Isi nama dan ucapan terlebih dahulu."); return; }
+  var list=document.getElementById("invWishList");
+  var d=document.createElement("div"); d.className="inv-card";
+  d.innerHTML='<div style="display:flex;justify-content:space-between;"><strong style="color:#d7ab54;">'+esc(n)+'</strong><span style="font-size:10.5px;opacity:.8;">'+esc(s)+'</span></div><div style="font-size:12.5px;margin-top:4px;">'+esc(m)+'</div>';
+  list.insertBefore(d, list.firstChild);
+  document.getElementById("rsvpMsg").value="";
+  showToast("Terima kasih atas ucapannya!");
+}
+</script>
+</body>
+</html>
